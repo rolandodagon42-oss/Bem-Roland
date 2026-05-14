@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Specs - TechSpecs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">TechSpecs</div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="nav-menu">
+                <a href="index.html" class="nav-link">Overview</a>
+                <a href="specs.html" class="nav-link active">Technical Specs</a>
+                <a href="components.html" class="nav-link">Components</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="buy.html" class="nav-link">Where to Buy</a>
+            </nav>
+        </div>
+    </header>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+    <main>
+        <section id="specs">
+            <div class="container">
+                <h2>Technical Specifications</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Model</th>
+                            <th>Key Feature</th>
+                            <th>Weight</th>
+                            <th>Material</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Keyboard</td>
+                            <td>MechPro</td>
+                            <td>Hot-swappable switches</td>
+                            <td>1.2kg</td>
+                            <td>Aluminum</td>
+                        </tr>
+                        <tr>
+                            <td>Mouse</td>
+                            <td>ErgoClick</td>
+                            <td>Wireless charging</td>
+                            <td>0.1kg</td>
+                            <td>Plastic</td>
+                        </tr>
+                        <tr>
+                            <td>System Unit</td>
+                            <td>PowerCore</td>
+                            <td>Modular components</td>
+                            <td>5kg</td>
+                            <td>Steel</td>
+                        </tr>
+                        <tr>
+                            <td>Monitor</td>
+                            <td>UltraView</td>
+                            <td>4K resolution</td>
+                            <td>3kg</td>
+                            <td>Aluminum</td>
+                        </tr>
+                        <tr>
+                            <td>Cellphone</td>
+                            <td>SmartEdge</td>
+                            <td>AI camera</td>
+                            <td>0.2kg</td>
+                            <td>Glass</td>
+                        </tr>
+                        <tr>
+                            <td>Headphone</td>
+                            <td>SoundWave</td>
+                            <td>Noise cancellation</td>
+                            <td>0.3kg</td>
+                            <td>Plastic</td>
+                        </tr>
+                        <tr>
+                            <td>Headset</td>
+                            <td>VoicePro</td>
+                            <td>Surround sound</td>
+                            <td>0.4kg</td>
+                            <td>Metal</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>TechSpecs. Owned and Managed by Rolando Dagon.</p>
+        </div>
+    </footer>
+</body>
+</html>

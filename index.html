@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSpecs - High-End Mechanical Keyboards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">TechSpecs</div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="nav-menu">
+                <a href="index.html" class="nav-link active">Overview</a>
+                <a href="specs.html" class="nav-link">Technical Specs</a>
+                <a href="components.html" class="nav-link">Components</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="buy.html" class="nav-link">Where to Buy</a>
+            </nav>
+        </div>
+    </header>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+    <main>
+        <section id="overview" class="hero">
+            <div class="container">
+                <h1>Premium Tech Specs for Ultimate Performance</h1>
+                <p>Discover our range of high-end tech products including keyboards, mouse, system units, monitors, cellphones, headphones, and headsets. Engineered for precision, durability, and cutting-edge technology.</p>
+                <a href="specs.html" class="btn">View Specs</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>TechSpecs. Owned and Managed by Rolando Dagon.</p>
+        </div>
+    </footer>
+</body>
+</html>

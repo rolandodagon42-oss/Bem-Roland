@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Components - TechSpecs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">TechSpecs</div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="nav-menu">
+                <a href="index.html" class="nav-link">Overview</a>
+                <a href="specs.html" class="nav-link">Technical Specs</a>
+                <a href="components.html" class="nav-link active">Components</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="buy.html" class="nav-link">Where to Buy</a>
+            </nav>
+        </div>
+    </header>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+    <main>
+        <section id="components">
+            <div class="container">
+                <h2>Key Components</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Hardware</h3>
+                        <ul>
+                            <li>High-performance processors</li>
+                            <li>Advanced cooling systems</li>
+                            <li>Durable build materials</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Software</h3>
+                        <ul>
+                            <li>Custom firmware</li>
+                            <li>Intuitive interfaces</li>
+                            <li>Seamless integration</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Accessories</h3>
+                        <ul>
+                            <li>Ergonomic designs</li>
+                            <li>Wireless connectivity</li>
+                            <li>Modular options</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>TechSpecs. Owned and Managed by Rolando Dagon.</p>
+        </div>
+    </footer>
+</body>
+</html>
